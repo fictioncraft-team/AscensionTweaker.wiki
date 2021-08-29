@@ -3,8 +3,8 @@ But only very little things are different.
 
 ```js
 {
-  "configurations": {
-    "pickup_fluid": [
+  "configurations": { //instead of configs, it is called configurations
+    "pickup_fluid": [ //this is the key and value of the map, dividing the config file to different sections for different things
       {
         "levelProvider": {
           "level": 2,
