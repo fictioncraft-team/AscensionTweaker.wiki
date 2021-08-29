@@ -4,4 +4,5 @@
 ### **1. FCLib Basics**
  * [FCLib Config Basics](https://github.com/FictionCraft-Team/FCLib/wiki)
 ### **1. AscensionTweaker**
- * [[New ObjectProviders|New-Object-Providers]]
+ * [[New Object Providers|New-Object-Providers]]
+ * [[New Config Map|New-Config-Map]]
